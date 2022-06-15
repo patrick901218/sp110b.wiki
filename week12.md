@@ -1,3 +1,5 @@
+筆記參考 : https://github.com/stereomp3/sp110b/blob/master/note/12.md
+
 * [riscv xv6原始碼](https://github.com/riscv2os/xv6/tree/master/kernel)
 
 C語言可以直接從高階語言穿透到機器碼，是非常低階的語言
