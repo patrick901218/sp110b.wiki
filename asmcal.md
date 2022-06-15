@@ -454,6 +454,8 @@ exit:   li $v0,10 #end program
 
 * result
 
+![image](https://user-images.githubusercontent.com/79677951/173853745-11da69e7-37d4-4757-baeb-10e983bc5d63.png)
+
 # 計算機二號
 ```asm
 	.data
@@ -875,6 +877,7 @@ exit:   li $v0,10 #end program
 ```
 
 * result
+![image](https://user-images.githubusercontent.com/79677951/173853560-26b29171-b433-4073-a864-284ed278e979.png)
 
 ---
 
