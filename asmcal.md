@@ -980,3 +980,7 @@ cont2:
 	syscall
 	jr	$ra
 ```
+* result
+
+![image](https://user-images.githubusercontent.com/79677951/173854457-720b0921-a33a-4392-ab8e-f351701a6233.png)
+
