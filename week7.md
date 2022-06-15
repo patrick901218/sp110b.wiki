@@ -1,4 +1,5 @@
-
+筆記參考:
+* [魏仲彥同學的筆記](https://github.com/stereomp3/sp110b/blob/master/note/07.md)
 
 ## C函式庫
 
