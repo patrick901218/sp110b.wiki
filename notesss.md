@@ -12,8 +12,6 @@
 
 # [week7](https://github.com/patrick901218/sp110b/wiki/week7)
 
-# [week8](https://github.com/patrick901218/sp110b/wiki/week8)
-
 # [week9](https://github.com/patrick901218/sp110b/wiki/week9)
 
 # [week10](https://github.com/patrick901218/sp110b/wiki/week10)
