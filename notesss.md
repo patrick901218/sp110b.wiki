@@ -12,7 +12,7 @@
 
 # [week7](https://github.com/patrick901218/sp110b/wiki/week7)
 
-# [組合語言練習](https://github.com/patrick901218/sp110b/wiki/asmcal)
+# [組合語言計算機實作&插入排序](https://github.com/patrick901218/sp110b/wiki/asmcal)
 
 # [week9](https://github.com/patrick901218/sp110b/wiki/week9)
 
